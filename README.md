@@ -1,44 +1,47 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg">
-  <img src="assets/header-light.svg" alt="Kauê · ykauttiz" width="100%">
-</picture>
+<a href="https://ykauttiz.github.io/contratempo/portfolio/"><img src="assets/serra.webp" width="100%" alt="Kauê Igor · @ykauttiz — abrir portfólio"></a>
 
-Sou o Kauê, desenvolvedor brasileiro em formação. Faço ferramentas em **Python e JavaScript** para resolver problemas que conheço de perto. Duas perguntas deram origem aos projetos abaixo: *o repasse do delivery bateu com os pedidos?* e *como voltar ao mesmo verso até acertar o tempo?*
+Sou o Kauê, desenvolvedor brasileiro em formação. Uso **JavaScript e Python** para criar ferramentas que eu mesmo gostaria de usar, de uma sala de ensaio a um conferidor de repasses de delivery.
 
-**[Abrir meu portfólio](https://ykauttiz.github.io/contratempo/portfolio/)** · A vitrine já reúne **cinco projetos**, com capturas das ferramentas e um preview estilizado do Rastro Curto. Abra **O que testar** para experimentar cada fluxo.
+[**Explorar o portfólio ↗**](https://ykauttiz.github.io/contratempo/portfolio/)　·　[Todos os repositórios](https://github.com/ykauttiz?tab=repositories)　·　[English](#english)
 
-### Rastro Curto
+## Experimente no navegador
 
-Uma página ficou lenta depois de uma mudança? Compare duas capturas da aba Rede por **contagens e percentuais** de erros HTTP e requisições lentas. No exemplo fictício, a proporção de requisições com 2 segundos ou mais cai de **33,3% para 0,0%**. O boletim exportado omite URLs, cookies e conteúdos das requisições.
+<a href="https://ykauttiz.github.io/contratempo/"><img src="assets/contratempo.svg" width="100%" alt="Contratempo — ensaio em loop de 0:03 a 0:06"></a>
 
-[Experimentar o antes e depois](https://ykauttiz.github.io/rastro-curto/) · [Ver o código](https://github.com/ykauttiz/rastro-curto)
+**Contratempo** sincroniza letra e áudio. Na faixa *Depois da chuva*, marque o trecho de 0:03 a 0:06 e ensaie a 0,75×. Depois, ajuste o tempo dos versos e exporte a legenda em SRT ou WebVTT.
 
-### Fecha a Conta
+[Ensaiar um verso](https://ykauttiz.github.io/contratempo/) · [Código](https://github.com/ykauttiz/contratempo) · [Testes](https://github.com/ykauttiz/contratempo/actions/workflows/contratempo-tests.yml)
 
-No exemplo fictício, dois depósitos de **R$ 60,00 e R$ 39,80** fecham o lote L01. O pedido 0019 ficou **R$ 1,50 abaixo do previsto**. Abra o pedido para conferir de onde saiu a diferença, até a linha do CSV. O cálculo usa centavos inteiros e os extratos ficam no dispositivo.
+<a href="https://ykauttiz.github.io/rastro-curto/"><img src="assets/rastro-curto.svg" width="100%" alt="Rastro Curto — no exemplo, as requisições de dois segundos ou mais caem de duas em seis para zero"></a>
 
-[Conferir o exemplo](https://ykauttiz.github.io/fecha-a-conta/) · [Ver o cálculo e o código](https://github.com/ykauttiz/fecha-a-conta) · [Testes](https://github.com/ykauttiz/fecha-a-conta/actions/workflows/conferencia.yml)
+**Rastro Curto** compara duas capturas de rede em formato HAR. No exemplo, duas das seis requisições demoravam pelo menos dois segundos. Depois da mudança, nenhuma. O boletim mostra as contagens e os percentuais sem expor URLs ou cookies.
 
-### Contratempo
+[Comparar capturas](https://ykauttiz.github.io/rastro-curto/) · [Código](https://github.com/ykauttiz/rastro-curto) · [Testes](https://github.com/ykauttiz/rastro-curto/actions/workflows/test.yml)
 
-Uma sala de ensaio para áudio e letras sincronizadas. Na faixa **Depois da chuva**, marque A no verso de 0:03 e B no de 0:06. Toque a 0,75× para ensaiar a passagem. O editor permite corrigir o tempo de cada verso e levar a letra para um vídeo em SRT ou WebVTT.
+<a href="https://ykauttiz.github.io/fecha-a-conta/"><img src="assets/fecha-a-conta.svg" width="100%" alt="Fecha a Conta — diferença de R$ 1,50 no pedido fictício 0019"></a>
 
-[Entrar na sala de ensaio](https://ykauttiz.github.io/contratempo/) · [Ver o código](https://github.com/ykauttiz/contratempo) · [Testes](https://github.com/ykauttiz/contratempo/actions/workflows/contratempo-tests.yml)
+**Fecha a Conta** confere pedidos, taxas e repasses de delivery. Procure o pedido **0019** no exemplo e siga a diferença de R$ 1,50 até a linha do CSV. Os cálculos usam centavos inteiros e os arquivos ficam no dispositivo.
 
-### Outros projetos
+[Conferir o pedido](https://ykauttiz.github.io/fecha-a-conta/) · [Código](https://github.com/ykauttiz/fecha-a-conta) · [Testes](https://github.com/ykauttiz/fecha-a-conta/actions/workflows/conferencia.yml)
 
-- **Porta Fechada** · Compare o acesso a canais e threads do Discord. Veja como um convite, um cargo ou o bloqueio de uma thread muda quem pode responder. [Simulador](https://ykauttiz.github.io/porta-fechada/) · [Código](https://github.com/ykauttiz/porta-fechada)
-- **Últimos 50 Metros** · Registre as condições da calçada, da travessia e do embarque de um ponto de ônibus. Consulte o histórico na próxima vistoria. [Abrir a ferramenta](https://ykauttiz.github.io/ultimos-50-metros/) · [Código](https://github.com/ykauttiz/ultimos-50-metros)
+## Outros projetos
 
-[Auditoria, testes e próximos passos das cinco ferramentas](ROADMAP.md) · [Matriz de validação e pendências](VALIDACAO.md) · [Prompt da manutenção contínua](PROMPT_AUTOMACAO.md)
+| Projeto | O que explorar |
+| --- | --- |
+| [Biblioteca](https://github.com/ykauttiz/biblioteca) | [Entre na estante](https://ykauttiz.github.io/biblioteca/) e abra a prévia do único livro em cores. |
+| [Porta Fechada](https://github.com/ykauttiz/porta-fechada) | [Simule permissões do Discord](https://ykauttiz.github.io/porta-fechada/) e descubra qual regra liberou uma resposta. |
+| [Últimos 50 Metros](https://github.com/ykauttiz/ultimos-50-metros) | [Registre uma vistoria](https://ykauttiz.github.io/ultimos-50-metros/) e acompanhe a acessibilidade no caminho até o ponto de ônibus. |
+| [VÉRTICE](https://github.com/ykauttiz/protocolo-nulo) | Observe como decisões individuais afetam uma sociedade simulada por agentes autônomos. |
+| [Kautrix](https://github.com/ykauttiz/Kautrix) | Estudos de recompilação estática e tradução gráfica com Vulkan em um fork de [Leonida](https://github.com/Vyzerythe/Leonida). |
 
-**Qualidade antes de novas funções.** Cada ferramenta mantém um fluxo de testes e casos fictícios reproduzíveis. A revisão do portfólio inclui segurança dos dados, compatibilidade móvel, acessibilidade e pendências de validação no mundo real. [Consulte a auditoria e os próximos passos](ROADMAP.md).
+### Como contribuir
 
-Encontrou um caso que a ferramenta trata errado? Abra uma issue no projeto e inclua o resultado esperado e um exemplo fictício que reproduza o problema. Nunca publique extratos financeiros, capturas HAR originais, localização residencial ou IDs reais de servidores.
+Encontrou um erro? Abra uma issue no repositório do projeto com os passos para reproduzir o problema, o resultado esperado e um exemplo fictício. Evite anexar extratos, capturas HAR originais, endereços ou IDs reais.
 
-<details>
-<summary>English</summary>
+[Plano de desenvolvimento](ROADMAP.md) · [Matriz de validação](VALIDACAO.md)
 
-I’m Kauê, a Brazilian developer learning by building tools in Python and JavaScript. **Fecha a Conta** reconciles delivery orders and payouts from local CSV files. **Contratempo** lets musicians loop a passage, edit timed lyrics and export subtitles. **Porta Fechada** compares Discord channel permissions, and **Últimos 50 Metros** records bus stop accessibility inspections. [Rastro Curto](https://ykauttiz.github.io/rastro-curto/) compares HAR network recordings and exports aggregate counts and rates without individual URLs or headers. [Explore the portfolio](https://ykauttiz.github.io/contratempo/portfolio/) and the [current roadmap](ROADMAP.md). The source and automated checks are linked above.
+### English
 
-</details>
+I’m Kauê, a Brazilian developer learning by building tools with JavaScript and Python. [Contratempo](https://ykauttiz.github.io/contratempo/) lets you rehearse a verse on repeat and edit timed lyrics. [Rastro Curto](https://ykauttiz.github.io/rastro-curto/) compares network recordings, and [Fecha a Conta](https://ykauttiz.github.io/fecha-a-conta/) checks delivery payouts against orders. All three include sample data so you can try them without uploading your own files.
+
+[Explore my portfolio ↗](https://ykauttiz.github.io/contratempo/portfolio/)
