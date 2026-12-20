@@ -6,17 +6,17 @@ Sou o Kauê, desenvolvedor brasileiro em formação. Trabalho com **JavaScript e
 
 ## Experimente no navegador
 
-Os três projetos abaixo têm exemplos prontos. Clique em uma imagem para testar sem usar seus próprios arquivos.
+Escolha um dos [seis projetos do portfólio](https://ykauttiz.github.io/contratempo/portfolio/#projetos) ou clique nas imagens abaixo para testar três exemplos com dados fictícios.
 
 <a href="https://ykauttiz.github.io/contratempo/"><img src="assets/contratempo.svg" width="100%" alt="Contratempo — ensaio em loop de 0:03 a 0:06"></a>
 
-**Contratempo** sincroniza letra e áudio. Na faixa *Depois da chuva*, marque o trecho de 0:03 a 0:06 e ensaie a 0,75×. Depois, ajuste o tempo dos versos e exporte a legenda em SRT ou WebVTT.
+**Contratempo** sincroniza letra e áudio. Na faixa *Depois da chuva*, marque o trecho de 0:03 a 0:06 e ensaie a 0,75×. Defina uma meta de quatro voltas para pausar automaticamente. Depois, ajuste o tempo dos versos e exporte a legenda em SRT ou WebVTT.
 
 [Ensaiar um verso](https://ykauttiz.github.io/contratempo/) · [Código](https://github.com/ykauttiz/contratempo) · [Testes](https://github.com/ykauttiz/contratempo/actions/workflows/contratempo-tests.yml)
 
 <a href="https://ykauttiz.github.io/rastro-curto/"><img src="assets/rastro-curto.svg" width="100%" alt="Rastro Curto — no exemplo, as requisições de dois segundos ou mais caem de duas em seis para zero"></a>
 
-**Rastro Curto** compara duas capturas de rede em formato HAR. No exemplo, duas das seis requisições demoravam pelo menos dois segundos. Depois da mudança, nenhuma. O boletim mostra as contagens e os percentuais sem expor URLs ou cookies.
+**Rastro Curto** compara duas capturas de rede em formato HAR. No exemplo, duas das seis requisições demoravam pelo menos dois segundos. Depois da mudança, nenhuma. Inverta as capturas para conferir a variação e revise o texto antes de copiar o boletim.
 
 [Comparar capturas](https://ykauttiz.github.io/rastro-curto/) · [Código](https://github.com/ykauttiz/rastro-curto) · [Testes](https://github.com/ykauttiz/rastro-curto/actions/workflows/test.yml)
 
@@ -34,7 +34,7 @@ Os três projetos abaixo têm exemplos prontos. Clique em uma imagem para testar
 | [Porta Fechada](https://github.com/ykauttiz/porta-fechada) | [Simule permissões do Discord](https://ykauttiz.github.io/porta-fechada/) e descubra qual regra liberou uma resposta. |
 | [Últimos 50 Metros](https://github.com/ykauttiz/ultimos-50-metros) | [Registre uma vistoria](https://ykauttiz.github.io/ultimos-50-metros/) e acompanhe a acessibilidade no caminho até o ponto de ônibus. |
 
-## Simulação e computação gráfica
+## Arquivo de estudos · simulação e computação gráfica
 
 | Projeto | O que explorar |
 | --- | --- |
